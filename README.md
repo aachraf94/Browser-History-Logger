@@ -1,5 +1,9 @@
 # Browser History Logger
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **Non-Intrusive Browser Monitoring System**
 
 A lightweight, proxy-free solution for monitoring browser history across multiple browsers without affecting internet speed or performance.
@@ -27,6 +31,17 @@ A lightweight, proxy-free solution for monitoring browser history across multipl
 | Microsoft Edge  | ✅ Supported |
 | Brave Browser   | ✅ Supported |
 | Mozilla Firefox | ✅ Supported |
+
+---
+
+## ⚖️ Responsible use
+
+This tool is made for parental supervision and for keeping your own history.
+
+- Install it only on devices that you own or manage, for your own minor children, or with the clear consent of the person concerned.
+- Tell the people concerned that the device is monitored, and why.
+- Monitoring an adult (partner, employee, roommate) without their knowledge is illegal in many countries.
+- The database contains private data: protect it and delete it when you no longer need it.
 
 ---
 
@@ -241,7 +256,6 @@ python browser_history_logger.py top 30
 | Real-time Capture | ✅ Yes                  | 5-minute intervals    |
 | SSL Certificate   | ❌ Required             | ✅ Not needed         |
 | Reliability       | Medium                  | ✅ High               |
-| User Detection    | Low                     | ✅ Undetectable       |
 
 ---
 
@@ -313,3 +327,7 @@ python browser_history_logger.py help
 
 **Version 2.0** - Updated January 2026  
 _Non-intrusive browser monitoring without proxy interference_
+
+## License
+
+[MIT](LICENSE) © [Achraf Abdelkebir](https://github.com/aachraf94)
